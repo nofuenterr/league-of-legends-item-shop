@@ -1,77 +1,117 @@
-## The Odin Project
-
 # Summoner's Shop
-In development...
 
-An E-commerce website inspired by Riot Game's League of Legends. The products are based on the game's in-game items.
+> A League of Legends-inspired e-commerce shop — browse and buy in-game items using real game data.
 
-### Features
-1. Feature 1
-2. Feature 2
-3. Feature 3
+![Preview](public/Desktop.png)
 
-### Built With
-- Vite + React
-- React Router
-- HTML5
-- CSS Modules
-
-### Getting Started
-In order to setup and work on this project on your own, you will need to:
-
-Clone this project:<br>
-`git clone https://github.com/nofuenterr/league-of-legends-item-shop.git`
-
-Once you have cloned this project, you can install the required dependencies by using:<br>
-`npm install`
-
-A live demo of the project can be started by using:<br>
-`npm run preview`
-
-Distribution files can be produced using:<br>
-`npm run build`
-
-### Credits/Acknowledgments
-This project is for personal use only. I do not own any of the rights for the assets used in this project.
-
-The product images used are from [League of Items](https://leagueofitems.com/).
-
-Product data were retrieved from Data Dragon - Riot Developer Portal [(link to docs)](https://developer.riotgames.com/docs/lol).
-
-### Display
-In development...
-
-### To-do
-## Priority: High
-- [x] Increment, decrement, and input value on cart items.
-- [x] CTA to Shop on: Home and Cart (if not empty, then under Checkout button)
-- [x] Item tags display
-- Filter by: 
-  - [x] search
-  - [x] tags
-  - [x] gold (shop currency)
-  - [ ] favorites
-  - [ ] recommended
-- [x] Filter tags display (cancellable/removable)
-- Sort by:
-  - [x] alphabetical order (A-Z & Z-A)
-  - [x] gold (from highest or lowest)
-  - [ ] recommended
-## Priority: Medium
-- [ ] Layout by: Gallery, List
-- [ ] Favorites feature
-- [x] Stocks feature (random)
-- [x] Discount feature
-- [ ] Shipping feature
-## Priority: Low
-- [ ] Profile feature (gold, inventory, stats)
-- [ ] Owned gold feature (profile)
-- [ ] Inventory feature (checked out items) (profile)
-- [ ] Selling feature
-- [ ] Item stats display
-- [ ] Total stats feature (profile)
-- [ ] Farm gold feature
+**Live Demo:** [summoners-shop.vercel.app](https://summoners-shop.vercel.app)
 
 ---
 
-Developed by **RR Nofuente**
+## Overview
+
+Summoner's Shop is a themed e-commerce experience inspired by Riot Games' League of Legends. Products are based on actual in-game items pulled from Riot's Data Dragon API. Users can browse, filter, sort, and add items to a cart — with game-accurate pricing in gold, random stock levels, and occasional discounts.
+
+---
+
+## Features
+
+- Browse in-game items with tags, costs, and descriptions
+- Filter by search query, item tags, and gold price range
+- Sort alphabetically (A–Z, Z–A) or by gold (high to low, low to high)
+- Active filter chips that can be removed individually
+- Add, increment, decrement, and remove items in the cart
+- Random stock and discount system per item
+- CTA shortcuts to shop from the Home and Cart pages
+
+---
+
+## Tech Stack
+
+| Category | Technology |
+|---|---|
+| Framework | React + Vite |
+| Language | JavaScript |
+| Styling | CSS Modules |
+| Routing | React Router |
+| Data | Riot Data Dragon API |
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js `v18+`
+
+### Installation
+
+```bash
+git clone https://github.com/nofuenterr/league-of-legends-item-shop.git
+cd league-of-legends-item-shop
+npm install
+```
+
+### Running the App
+
+```bash
+npm run preview
+```
+
+### Build
+
+```bash
+npm run build
+```
+
+---
+
+## Screenshots
+
+| Desktop | Tablet | Mobile |
+|---|---|---|
+| ![Desktop](public/Desktop.png) | ![Tablet](public/Tablet.png) | ![Mobile](public/Mobile.png) |
+
+---
+
+## To-do
+
+### In Progress / Upcoming
+
+- [ ] Filter by favorites
+- [ ] Filter by recommended
+- [ ] Sort by recommended
+- [ ] Layout toggle (Gallery / List view)
+- [ ] Favorites feature
+- [ ] Shipping feature
+- [ ] Profile feature (gold, inventory, stats)
+- [ ] Owned gold display
+- [ ] Inventory (checked out items)
+- [ ] Selling feature
+- [ ] Item stat display
+- [ ] Total stats aggregation
+- [ ] Farm gold feature
+
+### Completed
+
+- [x] Cart item quantity controls (increment, decrement, input)
+- [x] CTA to shop from Home and Cart
+- [x] Item tags display
+- [x] Filter by search, tags, and gold
+- [x] Removable active filter chips
+- [x] Sort alphabetically and by gold
+- [x] Stock system (randomized per item)
+- [x] Discount system
+
+---
+
+## Credits
+
+This project is for personal/portfolio use. I do not own any rights to League of Legends assets or intellectual property. All rights belong to Riot Games.
+
+- Item images sourced from [League of Items](https://leagueofitems.com/)
+- Product data from [Riot Data Dragon](https://developer.riotgames.com/docs/lol)
+
+---
+
+*Developed by **RR Nofuente***
